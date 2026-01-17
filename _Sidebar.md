@@ -1,1 +1,6 @@
-oh thats cool i didnt know you could put stuff over here, hello :D
+# FourFive Wiki
+## Legal
+[Privacy Policy](Privacy-Policy)
+[Terms of Service](Terms-of-Service)
+## Bot Commands
+nothing yet :3
