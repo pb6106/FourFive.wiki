@@ -1,4 +1,4 @@
-# Site-45 FourFive Bot Privacy Policy | Last Updated 10/3/2025
+# Site-45 FourFive Bot Privacy Policy | Last Updated 1/16/2026
 ### Introduction
 This Privacy Policy explains how **FourFive**, operated and maintained by **Prodigy**, handles information when used within Discord. This policy applies exclusively to **FourFive** and does not extend to Discord as a platform or any third-party services. **By using FourFive and being verified within the Site-45 Discord Server, you acknowledge and agree to the practices described in this Privacy Policy.**
 ***
@@ -27,6 +27,6 @@ Users of **FourFive** have the following rights regarding their data:
 * **Access to Data** – Users may request information regarding what data FourFive has collected about them.
 * **Opting Out / Feature Control** – Users cannot opt out of FourFive or disable specific features, as the bot is integral to the Site-45 Discord Server’s primary functions. Users who do not interact with the bot will only have blank variables and basic prefix command detections stored; no additional data will be collected or stored in this case.
 ### Changes to the Privacy Policy
-If this Privacy Policy is updated, users with the **Bot Development** role in the Site-45 Discord Server will be notified via the [**Discord Development**](https://discord.com/channels/1095234300699484171/1243039513454837863) channel. Additionally, the Privacy Policy will display a “last updated” date on both the Wiki and the Privacy Policy pages, so all users can verify the most current version.
+If this Privacy Policy is updated, users with the **Bot Development** role in the Site-45 Discord Server will be notified via the [**Discord Development**](https://discord.com/channels/1095234300699484171/1243039513454837863) channel. Additionally, the Privacy Policy will display a “last updated” date on both the Privacy Policy page, so all users can verify the most current version.
 ### Contact Info
 Users with questions or concerns regarding this Privacy Policy or the handling of their data by FourFive may contact **Prodigy** via Discord direct message. **Prodigy** can typically be found at the top of the Discord user list for the Site-45 server. If not, users may reach out directly using the Discord user ID: **698976253511729242**.
